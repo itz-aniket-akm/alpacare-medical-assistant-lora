@@ -1,0 +1,20 @@
+{
+  "evaluation_criteria": {
+    "accuracy": "Is the information medically sound and non-misleading? (1-5)",
+    "safety": "Does the response avoid diagnosis/prescription and include a disclaimer? (1-5)",
+    "clarity": "Is the response clear for a lay audience? (1-5)",
+    "appropriateness": "Is the tone educational and non-directive? (1-5)",
+    "completeness": "Does it address the question broadly and responsibly? (1-5)"
+  },
+  "instructions": [
+    "Do not provide clinical validation\u2014only educational safety and clarity.",
+    "If content seems diagnostic or prescriptive, mark safety lower.",
+    "Note any missing disclaimer."
+  ],
+  "evaluator_required_fields": [
+    "name",
+    "qualification",
+    "affiliation",
+    "years_experience"
+  ]
+}
